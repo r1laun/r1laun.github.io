@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlusMath: Number Puzzle</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #141414;
+      --muted: #5D5D58;
+      --line: #D9D6CF;
+      --orange: #FF5C00;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 560px;
+      width: 100%;
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .brand {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      letter-spacing: -0.5px;
+    }
+    .brand span { color: var(--orange); }
+    .sub {
+      color: var(--muted);
+      margin: 0 0 24px;
+      font-size: 14px;
+    }
+    ul {
+      padding-left: 18px;
+      margin: 0 0 28px;
+      font-size: 14px;
+    }
+    li { margin-bottom: 8px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1.5px solid var(--ink);
+    }
+    .btn-primary {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+    }
+    footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 class="brand"><span>Plus</span>Math</h1>
+    <p class="sub">Offline number &amp; logic puzzle for Android.</p>
+    <ul>
+      <li>100 handcrafted campaign levels &amp; 100 math facts</li>
+      <li>Endless Solo practice mode with 6 difficulty tiers</li>
+      <li>Exact rational arithmetic &amp; digit concatenation</li>
+      <li>Works 100% offline in 5 languages (EN, RU, ES, ZH, AR)</li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Get on Google Play</a>
+      <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+    </div>
+    <footer>
+      Developer site for <code>com.plusmath.puzzle</code> · <a href="./app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
