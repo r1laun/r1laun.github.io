@@ -1,107 +1,412 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="software">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PlusMath: Number Puzzle</title>
-  <style>
-    :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --ink: #141414;
-      --muted: #5D5D58;
-      --line: #D9D6CF;
-      --orange: #FF5C00;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      display: flex;
-      min-height: 100vh;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .card {
-      max-width: 560px;
-      width: 100%;
-      background: var(--surface);
-      border: 1.5px solid var(--ink);
-      border-radius: 16px;
-      padding: 32px;
-    }
-    .brand {
-      font-size: 28px;
-      font-weight: 700;
-      margin: 0 0 8px;
-      letter-spacing: -0.5px;
-    }
-    .brand span { color: var(--orange); }
-    .sub {
-      color: var(--muted);
-      margin: 0 0 24px;
-      font-size: 14px;
-    }
-    ul {
-      padding-left: 18px;
-      margin: 0 0 28px;
-      font-size: 14px;
-    }
-    li { margin-bottom: 8px; }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 12px 18px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      border: 1.5px solid var(--ink);
-    }
-    .btn-primary {
-      background: var(--orange);
-      border-color: var(--orange);
-      color: #FFFFFF;
-    }
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--ink);
-    }
-    footer {
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--line);
-      font-size: 12px;
-      color: var(--muted);
-    }
-    footer a { color: var(--muted); }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="gaming">
+  <title>R1laun Games — Minimalist Offline Math &amp; Logic Puzzle Games</title>
+  <meta name="description" content="R1laun Games is an independent game studio building minimalist, offline-first math and logic puzzle games for Android. Play PlusMath free with 100 no-Wi-Fi levels.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://r1laun.github.io/">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="R1laun Games">
+  <meta property="og:title" content="R1laun Games — Minimalist Offline Puzzle Games">
+  <meta property="og:description" content="Independent studio behind PlusMath: 100 offline math puzzle levels on Android with zero Wi-Fi required. Play a live level directly in your browser.">
+  <meta property="og:url" content="https://r1laun.github.io/">
+  <meta property="og:image" content="https://r1laun.github.io/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="R1laun Games — Minimalist Offline Puzzle Games">
+  <meta name="twitter:description" content="Creator of PlusMath (100 offline math puzzles on Android). Try Level 19 live on the site.">
+  <meta name="twitter:image" content="https://r1laun.github.io/assets/og-image.png">
+
+  <!-- Structured Data (Organization + WebSite + VideoGame + FAQPage) for Google & AI Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://r1laun.github.io/#organization",
+        "name": "R1laun Games",
+        "alternateName": ["r1laun games", "r1laun"],
+        "url": "https://r1laun.github.io/",
+        "logo": "https://r1laun.github.io/assets/avatar.png",
+        "description": "Independent mobile game studio creating minimalist, offline-first math and logic puzzle games designed for quick mental resets without Wi-Fi.",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.plusmath.puzzle",
+          "https://www.youtube.com/@r1laun_games",
+          "https://www.instagram.com/r1laun_games",
+          "https://www.tiktok.com/@r1laun.games"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://r1laun.github.io/#website",
+        "url": "https://r1laun.github.io/",
+        "name": "R1laun Games",
+        "publisher": { "@id": "https://r1laun.github.io/#organization" }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://r1laun.github.io/games/plusmath/#game",
+        "name": "PlusMath",
+        "url": "https://r1laun.github.io/games/plusmath/",
+        "image": "https://r1laun.github.io/assets/og-image.png",
+        "description": "PlusMath is a free offline math puzzle game for Android by R1laun Games. Players combine every given digit exactly once using +, -, ×, ÷, parentheses, powers (^), square roots (√), and factorials (!) across 100 handcrafted levels.",
+        "genre": ["Puzzle", "Educational", "Math Puzzle", "Brain Teaser"],
+        "playMode": "SinglePlayer",
+        "gamePlatform": ["Android"],
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "author": { "@id": "https://r1laun.github.io/#organization" },
+        "publisher": { "@id": "https://r1laun.github.io/#organization" },
+        "installUrl": "https://play.google.com/store/apps/details?id=com.plusmath.puzzle",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.plusmath.puzzle",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "featureList": [
+          "100 handcrafted offline campaign levels and 100 math facts",
+          "Endless Solo practice mode with 6 difficulty tiers",
+          "Exact rational arithmetic with +, -, ×, ÷, parentheses, powers (^), square roots (√), and factorials (!)",
+          "Works 100% offline in 5 languages (EN, RU, ES, ZH, AR)"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://r1laun.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is PlusMath by R1laun Games?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PlusMath (package ID com.plusmath.puzzle) is a free, offline Android math puzzle game created by R1laun Games. Each of its 100 levels gives you a small set of digits and a target number; you must use every digit exactly once with +, −, ×, ÷, parentheses, powers (^), square roots (√), and factorials (!) to reach the target."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does PlusMath work offline without Wi-Fi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All 100 levels of PlusMath run 100% offline with no internet connection required, making it ideal for flights, commutes, and quick screen-time resets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is PlusMath different from classic 24 Game apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Classic 24 Game puzzles restrict players to four digits, four basic operations, and a single target of 24. PlusMath expands the mechanic with varied targets (such as 64, 75, 120, 125, and 720) and unlocks powers (^), square roots (√), and factorials (!) across 100 progressive levels."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What other games is R1laun Games developing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "R1laun Games is focused on minimalist, offline-first puzzle and logic games for mobile. Alongside ongoing updates to PlusMath, the studio is prototyping a second minimalist logic puzzle title."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <main class="card">
-    <h1 class="brand"><span>Plus</span>Math</h1>
-    <p class="sub">Offline number &amp; logic puzzle for Android.</p>
-    <ul>
-      <li>100 handcrafted campaign levels &amp; 100 math facts</li>
-      <li>Endless Solo practice mode with 6 difficulty tiers</li>
-      <li>Exact rational arithmetic &amp; digit concatenation</li>
-      <li>Works 100% offline in 5 languages (EN, RU, ES, ZH, AR)</li>
-    </ul>
-    <div class="actions">
-      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Get on Google Play</a>
-      <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="./">
+        <img class="brand-mark" src="./assets/avatar.png" alt="R1laun Games logo" width="34" height="34">
+        <span>R1laun Games</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#plusmath">PlusMath</a></li>
+          <li><a href="#roadmap">Games</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Get PlusMath</a>
     </div>
-    <footer>
-      Developer site for <code>com.plusmath.puzzle</code> · <a href="./app-ads.txt">app-ads.txt</a>
-    </footer>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <img src="./assets/banner.png" alt="" width="2560" height="1440">
+      </div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 data-enter>Minimalist offline math &amp; logic games.</h1>
+          <p class="hero-lead" data-enter="2">R1laun Games is an independent mobile studio crafting fast, no-Wi-Fi brain puzzles. Our flagship release, PlusMath, packs 100 handcrafted number puzzles for Android.</p>
+          <div class="hero-actions" data-enter="3">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Play PlusMath on Google Play</a>
+            <a class="btn btn-secondary" href="#plusmath">Try Level 19 in Browser</a>
+          </div>
+          <div class="hero-facts" data-enter="3">
+            <span><strong>100</strong> offline levels</span>
+            <span><strong>0</strong> Wi-Fi required</span>
+            <span><strong>Android</strong> free download</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plusmath" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>PlusMath: use every digit once to hit the target.</h2>
+          <p>Simple rules, sharp twists. Combine your digits with arithmetic, powers, square roots, and factorials before your three hearts run out. Test four real levels right here.</p>
+        </div>
+
+        <div class="flagship-grid">
+          <div id="plusmath-demo" class="puzzle-console" aria-label="Interactive PlusMath playable web demo">
+            <div class="console-top">
+              <div class="console-title">PlusMath Live Demo</div>
+              <div class="level-tabs" data-tabs role="tablist" aria-label="Select demo level"></div>
+            </div>
+
+            <div class="board-meta">
+              <span>RULE: USE EACH DIGIT ONCE</span>
+              <span class="hearts-display" data-hearts></span>
+            </div>
+
+            <div class="target-row">
+              <span class="target-label">Target</span>
+              <span class="target-value" data-target>125</span>
+            </div>
+
+            <div class="expr-screen" aria-live="polite">
+              <span data-expr>Tap digits &amp; operators</span>
+              <span class="expr-result" data-live></span>
+            </div>
+
+            <div class="status-banner" data-status role="status"></div>
+
+            <div class="digits-row" data-digits></div>
+
+            <div class="ops-grid" data-ops>
+              <button type="button" class="key-btn" data-op="+">+</button>
+              <button type="button" class="key-btn" data-op="−">−</button>
+              <button type="button" class="key-btn" data-op="×">×</button>
+              <button type="button" class="key-btn" data-op="÷">÷</button>
+              <button type="button" class="key-btn" data-op="^">^</button>
+              <button type="button" class="key-btn" data-op="√">√</button>
+              <button type="button" class="key-btn" data-op="!">!</button>
+              <button type="button" class="key-btn" data-op="(">(</button>
+              <button type="button" class="key-btn" data-op=")">)</button>
+              <button type="button" class="key-btn" data-hint title="Show hint">?</button>
+            </div>
+
+            <div class="console-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-clear>Clear</button>
+              <button type="button" class="btn btn-secondary btn-sm" data-back>Undo</button>
+              <button type="button" class="btn btn-primary btn-sm" data-check>Check Answer</button>
+            </div>
+          </div>
+
+          <div class="spec-panel">
+            <h3>Technical Specification</h3>
+            <p>Built for players who want a clean mental reset during a flight, subway ride, or short break — inspired by classic 24 Game puzzles, elevated with scientific operators.</p>
+            <table class="spec-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Developer</th>
+                  <td>R1laun Games</td>
+                </tr>
+                <tr>
+                  <th scope="row">Platform</th>
+                  <td>Android (Google Play)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Package ID</th>
+                  <td><span class="mono-code">com.plusmath.puzzle</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Content</th>
+                  <td>100 handcrafted levels, 100 math facts &amp; Endless Solo (6 tiers)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Languages</th>
+                  <td>5 languages (EN, RU, ES, ZH, AR)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Operators</th>
+                  <td><span class="mono-code">+ − × ÷ ( ) ^ √ !</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Connection</th>
+                  <td>100% offline / Airplane mode ready</td>
+                </tr>
+                <tr>
+                  <th scope="row">Price</th>
+                  <td>Free to download</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="spec-cta-row">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Download on Google Play</a>
+              <a class="btn btn-secondary" href="./games/plusmath/">Full PlusMath Page</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section section-white">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Games &amp; Studio Roadmap</h2>
+          <p>Every R1laun Games release follows three constraints: instant launch, readable monochrome-first UI, and full offline playability.</p>
+        </div>
+
+        <div class="roadmap-list">
+          <article class="roadmap-item">
+            <div class="roadmap-status is-live">Released · Android</div>
+            <div>
+              <h3>PlusMath</h3>
+              <p>100 offline math puzzles where every digit must be used once. Features powers, square roots, factorials, and 3-heart runs designed for 15-second mental resets.</p>
+            </div>
+            <div class="roadmap-action">
+              <a class="btn btn-secondary btn-sm" href="./games/plusmath/">Inspect Game</a>
+            </div>
+          </article>
+
+          <article class="roadmap-item">
+            <div class="roadmap-status">In Development</div>
+            <div>
+              <h3>PlusMath — Daily &amp; Community Packs</h3>
+              <p>Expanding PlusMath with tougher 4-digit boss levels, community-submitted puzzles, and speedrun timers built from player feedback on YouTube, Instagram, and TikTok.</p>
+            </div>
+            <div class="roadmap-action">
+              <a class="btn btn-secondary btn-sm" href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">Follow Updates</a>
+            </div>
+          </article>
+
+          <article class="roadmap-item">
+            <div class="roadmap-status">Prototyping</div>
+            <div>
+              <h3>Untitled Logic Puzzle #2</h3>
+              <p>A new minimalist offline spatial and deduction puzzle game sharing the R1laun Games visual system. Early prototypes are currently in internal testing.</p>
+            </div>
+            <div class="roadmap-action">
+              <a class="btn btn-secondary btn-sm" href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Devlog on IG</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Puzzle Guides &amp; Offline Game Comparisons</h2>
+          <p>Practical reference guides on number-target math strategies and offline Android puzzle games.</p>
+        </div>
+
+        <div class="guides-grid">
+          <a class="guide-link-card" href="./guides/best-offline-math-puzzle-games-android/">
+            <div>
+              <h3>Best Offline Math Puzzle Games for Android (No Wi-Fi Needed)</h3>
+              <p>An honest comparison of offline math and logic puzzle games on Google Play — comparing rule depth, scientific operators, session speed, and airplane-mode reliability.</p>
+            </div>
+            <span class="guide-meta">Read Comparison Guide →</span>
+          </a>
+
+          <a class="guide-link-card" href="./guides/how-to-solve-number-target-puzzles/">
+            <div>
+              <h3>How to Solve 24 Game &amp; Number Target Puzzles Fast</h3>
+              <p>Four repeatable patterns — factorials (4! = 24, 5! = 120, 6! = 720), hidden roots, power ladders, and classic fraction inversions — with worked examples.</p>
+            </div>
+            <span class="guide-meta">Read Strategy Guide →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-white">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+          <p>Direct answers about R1laun Games, PlusMath mechanics, and offline compatibility.</p>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>What is PlusMath by R1laun Games?</summary>
+            <p>PlusMath (<span class="mono-code">com.plusmath.puzzle</span>) is a free Android math puzzle game with 100 offline levels. Each level gives you a small set of digits and a target number; you use every digit exactly once with <span class="mono-code">+ − × ÷ ( ) ^ √ !</span> to reach the target.</p>
+          </details>
+          <details>
+            <summary>Does PlusMath work offline without Wi-Fi or mobile data?</summary>
+            <p>Yes. Every level in PlusMath runs locally on your Android device with zero internet connection required, making it reliable for flights, commutes, and low-signal areas.</p>
+          </details>
+          <details>
+            <summary>How is PlusMath different from classic 24 Game apps?</summary>
+            <p>Classic 24 Game puzzles always target 24 using only four arithmetic operations. PlusMath varies the target (such as 64, 75, 120, 125, and 720) and adds exponents (<span class="mono-code">^</span>), square roots (<span class="mono-code">√</span>), and factorials (<span class="mono-code">!</span>), unlocking far richer solutions from just 3 or 4 digits.</p>
+          </details>
+          <details>
+            <summary>Where can I follow R1laun Games and suggest puzzle ideas?</summary>
+            <p>We publish daily short math puzzles and dev updates on <a href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Instagram</a>, and <a href="https://www.tiktok.com/@r1laun.games" target="_blank" rel="noopener">TikTok</a>. Machine-readable studio documentation is available at <a href="./llms.txt">llms.txt</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="./assets/avatar.png" alt="R1laun Games emblem" width="36" height="36">
+            <span>R1laun Games</span>
+          </div>
+          <p class="footer-note">Independent mobile game studio crafting minimalist, offline-first math and logic puzzles.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Games &amp; Guides</h3>
+          <ul>
+            <li><a href="./games/plusmath/">PlusMath (Android)</a></li>
+            <li><a href="./guides/best-offline-math-puzzle-games-android/">Best Offline Math Games</a></li>
+            <li><a href="./guides/how-to-solve-number-target-puzzles/">Number Target Strategy Guide</a></li>
+            <li><a href="./llms.txt">llms.txt (AI &amp; Press Facts)</a></li>
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./app-ads.txt">app-ads.txt</a></li>
+            <li><a href="./sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Official Channels</h3>
+          <ul>
+            <li><a href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Google Play — PlusMath</a></li>
+            <li><a href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">YouTube (@r1laun_games)</a></li>
+            <li><a href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Instagram (@r1laun_games)</a></li>
+            <li><a href="https://www.tiktok.com/@r1laun.games" target="_blank" rel="noopener">TikTok (@r1laun.games)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 R1laun Games. All rights reserved.</span>
+        <span>Built for fast loading, accessibility, and full offline clarity.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./plusmath-demo.js" defer></script>
 </body>
 </html>
