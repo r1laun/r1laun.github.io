@@ -1,4 +1,4 @@
-/* Interactive PlusMath Web Demo — Exact Rules: use every digit ONCE (+ - * / ^ sqrt ! parentheses) */
+/* Interactive PlusMath Web Demo: use every digit once (+ - * / ^ sqrt ! parentheses) */
 (function () {
   const LEVELS = [
     { id: "lvl19", label: "Lvl 19", digits: [1, 4, 5], target: 125, hint: "Think powers: 5 to what exponent equals 125?" },
@@ -223,7 +223,7 @@
     if (hearts === 0) {
       hearts = 3;
       tokens = [];
-      setStatus("Fresh attempt — 3 hearts restored.", "");
+      setStatus("Board reset. 3 hearts restored.", "");
       render();
       return;
     }
@@ -239,7 +239,7 @@
       hearts = Math.max(0, hearts - 1);
       const got = formatNumber(res);
       if (hearts === 0) {
-        setStatus("0 hearts left (got " + got + "). Press Clear to retry — or test yourself in the Android app.", "is-err");
+        setStatus("0 hearts left (got " + got + "). Press Clear to retry, or try the Android app.", "is-err");
       } else {
         setStatus("Got " + got + ", target is " + lvl.target + ". " + hearts + " heart" + (hearts === 1 ? "" : "s") + " left.", "is-err");
       }
