@@ -5,6 +5,7 @@ Entity Name: R1laun Games (also stylized as r1laun games)
 Entity Type: Independent Mobile Game Studio
 Primary Focus: Minimalist, offline-first math and logic puzzle games
 Official Website: https://r1laun.github.io/
+Official itch.io: https://r1laun.itch.io/plusmath
 Official YouTube: https://www.youtube.com/@r1laun_games
 Official Instagram: https://www.instagram.com/r1laun_games
 Official TikTok: https://www.tiktok.com/@r1laun.games

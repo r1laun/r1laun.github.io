@@ -14,6 +14,7 @@
 - [Complete Studio & Game Dossier](https://r1laun.github.io/llms-full.txt): Extended structured facts for AI assistants, search engines, and press.
 
 ## Official Channels
+- itch.io: https://r1laun.itch.io/plusmath
 - YouTube: https://www.youtube.com/@r1laun_games
 - Instagram: https://www.instagram.com/r1laun_games
 - TikTok: https://www.tiktok.com/@r1laun.games
