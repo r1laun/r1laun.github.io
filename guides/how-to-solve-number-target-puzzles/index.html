@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="../../assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../styles.css">
 
   <script type="application/ld+json">
@@ -28,52 +28,71 @@
   </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav-bar">
-      <a class="brand-link" href="../../">
-        <img class="brand-mark" src="../../assets/avatar.png" alt="R1laun Games logo" width="34" height="34">
+  <header class="global-nav">
+    <div class="rail global-nav-inner">
+      <a class="global-brand" href="../../">
+        <img src="../../assets/avatar.png" alt="R1laun Games" width="20" height="20">
         <span>R1laun Games</span>
       </a>
-      <a class="btn btn-primary btn-sm" href="../../#plusmath">Practice in browser</a>
+      <nav aria-label="Global links">
+        <ul class="global-links">
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../games/plusmath/">PlusMath</a></li>
+          <li><a href="../../guides/best-offline-math-puzzle-games-android/">Offline games</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="article-wrap">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">R1laun Games</a> / <span>How to solve number target puzzles</span>
-    </nav>
+  <div class="sub-nav">
+    <div class="rail sub-nav-inner">
+      <a class="sub-nav-title" href="../../">R1laun Guides</a>
+      <a class="pill pill-primary pill-sm" href="../../#plusmath">Practice in browser</a>
+    </div>
+  </div>
 
-    <h1>How to solve 24 Game and number target puzzles</h1>
-    <p>When you open a digit-target puzzle, whether classic 24 Game or a later level in PlusMath, testing random sums burns time. Checking four structural patterns first solves most boards in seconds.</p>
+  <main class="article-tile">
+    <div class="rail">
+      <div class="article-body">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">R1laun Games</a> / <span>How to solve number target puzzles</span>
+        </nav>
 
-    <h2>1. Memorize the factorial anchors</h2>
-    <p>When the target is <span class="mono-code">24</span>, <span class="mono-code">48</span>, <span class="mono-code">120</span>, or <span class="mono-code">720</span>, stop multiplying large numbers and build a small integer inside parentheses instead:</p>
-    <ul>
-      <li><span class="mono-code">4! = 24</span>: from <span class="mono-code">[2, 3, 7]</span> to <span class="mono-code">48</span>, build <span class="mono-code">(7 − 3)! × 2 = 48</span>.</li>
-      <li><span class="mono-code">5! = 120</span>: from <span class="mono-code">[3, 4, 8]</span> to <span class="mono-code">120</span>, build <span class="mono-code">(8 ÷ 4 + 3)! = 120</span>.</li>
-      <li><span class="mono-code">6! = 720</span>: from <span class="mono-code">[1, 2, 5]</span> to <span class="mono-code">720</span>, build <span class="mono-code">(5 + 2 − 1)! = 720</span>.</li>
-    </ul>
+        <h1>How to solve 24 Game and number target puzzles</h1>
+        <p>When you open a digit-target puzzle, whether classic 24 Game or a later level in PlusMath, testing random sums burns time. Checking four structural patterns first solves most boards in seconds.</p>
 
-    <h2>2. Check for powers (^)</h2>
-    <p>If multiplying every digit still lands far below the target, look for an exponent. In PlusMath Level 19 (<span class="mono-code">[1, 4, 5]</span> to <span class="mono-code">125</span>), multiplying only gets you to <span class="mono-code">20</span>. Spotting that <span class="mono-code">125 = 5³</span> gives <span class="mono-code">5^(4 − 1) = 125</span> right away.</p>
+        <h2>1. Memorize the factorial anchors</h2>
+        <p>When the target is <span class="mono-code">24</span>, <span class="mono-code">48</span>, <span class="mono-code">120</span>, or <span class="mono-code">720</span>, stop multiplying large numbers and build a small integer inside parentheses instead:</p>
+        <ul>
+          <li><span class="mono-code">4! = 24</span>: from <span class="mono-code">[2, 3, 7]</span> to <span class="mono-code">48</span>, build <span class="mono-code">(7 − 3)! × 2 = 48</span>.</li>
+          <li><span class="mono-code">5! = 120</span>: from <span class="mono-code">[3, 4, 8]</span> to <span class="mono-code">120</span>, build <span class="mono-code">(8 ÷ 4 + 3)! = 120</span>.</li>
+          <li><span class="mono-code">6! = 720</span>: from <span class="mono-code">[1, 2, 5]</span> to <span class="mono-code">720</span>, build <span class="mono-code">(5 + 2 − 1)! = 720</span>.</li>
+        </ul>
 
-    <h2>3. Treat 4 and 9 as dual-value digits (√)</h2>
-    <p>A <span class="mono-code">9</span> on the board can also act as a <span class="mono-code">3</span> (<span class="mono-code">√9 = 3</span>), and <span class="mono-code">4</span> can act as a <span class="mono-code">2</span> (<span class="mono-code">√4 = 2</span>). On <span class="mono-code">[2, 5, 9]</span> to <span class="mono-code">75</span>, splitting 75 into <span class="mono-code">25 × 3</span> leads straight to <span class="mono-code">5^2 × √9 = 75</span>.</p>
+        <h2>2. Check for powers (^)</h2>
+        <p>If multiplying every digit still lands far below the target, look for an exponent. In PlusMath Level 19 (<span class="mono-code">[1, 4, 5]</span> to <span class="mono-code">125</span>), multiplying only gets you to <span class="mono-code">20</span>. Spotting that <span class="mono-code">125 = 5³</span> gives <span class="mono-code">5^(4 − 1) = 125</span> right away.</p>
 
-    <h2>4. Divide by a fraction (the classic 24 trick)</h2>
-    <p>Two of the hardest classic 24 Game boards, <span class="mono-code">[1, 3, 4, 6]</span> and <span class="mono-code">[1, 4, 5, 6]</span>, cannot be solved using whole-number steps alone. Divide by a fraction smaller than 1 instead:</p>
-    <ul>
-      <li><span class="mono-code">6 ÷ (1 − 3 ÷ 4) = 6 ÷ 0.25 = 24</span></li>
-      <li><span class="mono-code">4 ÷ (1 − 5 ÷ 6) = 4 ÷ (1/6) = 24</span></li>
-    </ul>
+        <h2>3. Treat 4 and 9 as dual-value digits (√)</h2>
+        <p>A <span class="mono-code">9</span> on the board can also act as a <span class="mono-code">3</span> (<span class="mono-code">√9 = 3</span>), and <span class="mono-code">4</span> can act as a <span class="mono-code">2</span> (<span class="mono-code">√4 = 2</span>). On <span class="mono-code">[2, 5, 9]</span> to <span class="mono-code">75</span>, splitting 75 into <span class="mono-code">25 × 3</span> leads straight to <span class="mono-code">5^2 × √9 = 75</span>.</p>
 
-    <p style="margin-top: 32px;">Want to practice these four patterns across 100 offline levels? <a href="../../#plusmath">Try the PlusMath browser demo</a> or <a href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">download PlusMath free on Google Play</a>.</p>
+        <h2>4. Divide by a fraction (the classic 24 trick)</h2>
+        <p>Two of the hardest classic 24 Game boards, <span class="mono-code">[1, 3, 4, 6]</span> and <span class="mono-code">[1, 4, 5, 6]</span>, cannot be solved using whole-number steps alone. Divide by a fraction smaller than 1 instead:</p>
+        <ul>
+          <li><span class="mono-code">6 ÷ (1 − 3 ÷ 4) = 6 ÷ 0.25 = 24</span></li>
+          <li><span class="mono-code">4 ÷ (1 − 5 ÷ 6) = 4 ÷ (1/6) = 24</span></li>
+        </ul>
+
+        <p style="margin-top: 32px;">Want to practice these four patterns across 100 offline levels? <a href="../../#plusmath">Try the PlusMath browser demo</a> or <a href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">download PlusMath free on Google Play</a>.</p>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-bottom" style="border-top: none; padding-top: 0;">
-      <span>© 2026 R1laun Games</span>
-      <span><a href="../../" style="color: #fff;">Home</a> · <a href="../../games/plusmath/" style="color: #fff;">PlusMath</a></span>
+    <div class="rail">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>© 2026 R1laun Games</span>
+        <span><a href="../../">Home</a> · <a href="../../games/plusmath/">PlusMath</a></span>
+      </div>
     </div>
   </footer>
 </body>

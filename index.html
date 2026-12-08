@@ -13,10 +13,9 @@
   <link rel="apple-touch-icon" href="./assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 
-  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="R1laun Games">
   <meta property="og:title" content="R1laun Games | Offline math and logic puzzle games">
@@ -28,7 +27,6 @@
   <meta name="twitter:description" content="Maker of PlusMath (100 offline math puzzles on Android). Try Level 19 live on the site.">
   <meta name="twitter:image" content="https://r1laun.github.io/assets/og-image.png">
 
-  <!-- Structured Data (Organization + WebSite + VideoGame + FAQPage) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -127,62 +125,92 @@
   </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav-bar">
-      <a class="brand-link" href="./">
-        <img class="brand-mark" src="./assets/avatar.png" alt="R1laun Games logo" width="34" height="34">
+  <header class="global-nav">
+    <div class="rail global-nav-inner">
+      <a class="global-brand" href="./">
+        <img src="./assets/avatar.png" alt="R1laun Games" width="20" height="20">
         <span>R1laun Games</span>
       </a>
-      <nav aria-label="Primary navigation">
-        <ul class="nav-links">
-          <li><a href="#plusmath">PlusMath</a></li>
-          <li><a href="#roadmap">Games</a></li>
-          <li><a href="#guides">Guides</a></li>
-          <li><a href="#faq">FAQ</a></li>
+      <nav aria-label="Global links">
+        <ul class="global-links">
+          <li><a href="./games/plusmath/">PlusMath</a></li>
+          <li><a href="./guides/best-offline-math-puzzle-games-android/">Offline games</a></li>
+          <li><a href="./guides/how-to-solve-number-target-puzzles/">Strategy guide</a></li>
+          <li><a href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Instagram</a></li>
         </ul>
       </nav>
-      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Get PlusMath</a>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-art" aria-hidden="true">
-        <img src="./assets/banner.png" alt="" width="2560" height="1440">
+  <div class="sub-nav">
+    <div class="rail sub-nav-inner">
+      <a class="sub-nav-title" href="./">R1laun Studio</a>
+      <div class="sub-nav-right">
+        <ul class="sub-nav-links">
+          <li><a href="#plusmath">Play demo</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="pill pill-primary pill-sm" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Get PlusMath</a>
       </div>
-      <div class="wrap hero-grid">
+    </div>
+  </div>
+
+  <main>
+    <section class="hero-tile">
+      <div class="rail hero-layout">
         <div class="hero-copy">
           <h1 data-enter>Offline math and logic puzzle games.</h1>
           <p class="hero-lead" data-enter="2">R1laun Games is a small independent studio building mobile puzzles that work without Wi-Fi. Our first release, PlusMath, has 100 number levels for Android.</p>
           <div class="hero-actions" data-enter="3">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Play PlusMath on Google Play</a>
-            <a class="btn btn-secondary" href="#plusmath">Try Level 19 in browser</a>
+            <a class="pill pill-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Play on Google Play</a>
+            <a class="pill pill-outline" href="#plusmath">Try Level 19</a>
           </div>
-          <div class="hero-facts" data-enter="3">
-            <span><strong>100</strong> offline levels</span>
-            <span><strong>0</strong> Wi-Fi required</span>
-            <span><strong>Free</strong> on Android</span>
+          <div class="hero-metrics" data-enter="3">
+            <div class="metric-item">
+              <span class="metric-val">100</span>
+              <span class="metric-lbl">Offline levels</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">5</span>
+              <span class="metric-lbl">Languages</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">Free</span>
+              <span class="metric-lbl">On Android</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-plate" data-enter="2">
+          <div class="hero-plate-frame">
+            <img class="plate-art" src="./assets/banner.png" alt="R1laun Games geometric monochrome pattern" width="2560" height="1440">
+            <div class="plate-emblem">
+              <img src="./assets/avatar.png" alt="R1laun Games emblem" width="56" height="56">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="plusmath" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>PlusMath: use every digit once to hit the target.</h2>
-          <p>Combine the given digits using basic math, powers, square roots, and factorials before your three hearts run out. You can try four real levels below.</p>
+    <section id="plusmath" class="tile tile-dark">
+      <div class="rail">
+        <div class="tile-head">
+          <h2>PlusMath. Every digit used once.</h2>
+          <p>Combine the given digits using arithmetic, powers, square roots, and factorials before your three hearts run out. Test four real levels right here.</p>
         </div>
 
         <div class="flagship-grid">
           <div id="plusmath-demo" class="puzzle-console" aria-label="Interactive PlusMath playable web demo">
             <div class="console-top">
-              <div class="console-title">PlusMath live demo</div>
+              <div class="console-title">PlusMath</div>
               <div class="level-tabs" data-tabs role="tablist" aria-label="Select demo level"></div>
             </div>
 
             <div class="board-meta">
-              <span>RULE: USE EACH DIGIT ONCE</span>
+              <span>USE EACH DIGIT ONCE</span>
               <span class="hearts-display" data-hearts></span>
             </div>
 
@@ -214,60 +242,62 @@
             </div>
 
             <div class="console-actions">
-              <button type="button" class="btn btn-secondary btn-sm" data-clear>Clear</button>
-              <button type="button" class="btn btn-secondary btn-sm" data-back>Undo</button>
-              <button type="button" class="btn btn-primary btn-sm" data-check>Check Answer</button>
+              <button type="button" class="key-action" data-clear>Clear</button>
+              <button type="button" class="key-action" data-back>Undo</button>
+              <button type="button" class="key-submit" data-check>Check Answer</button>
             </div>
           </div>
 
           <div class="spec-panel">
-            <h3>About the game</h3>
-            <p>PlusMath starts from the idea behind classic 24 Game puzzles, then opens up the keypad with exponents, roots, and factorials. A round takes under a minute, which makes it easy to play on a flight or a short commute.</p>
-            <table class="spec-table">
-              <tbody>
-                <tr>
-                  <th scope="row">Developer</th>
-                  <td>R1laun Games</td>
-                </tr>
-                <tr>
-                  <th scope="row">Platform</th>
-                  <td>Android (Google Play)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Modes</th>
-                  <td>100 campaign levels, 100 math facts, and Endless Solo (6 tiers)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Languages</th>
-                  <td>English, Russian, Spanish, Chinese, Arabic</td>
-                </tr>
-                <tr>
-                  <th scope="row">Operators</th>
-                  <td><span class="mono-code">+ − × ÷ ( ) ^ √ !</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">Offline play</th>
-                  <td>Works in airplane mode with no internet</td>
-                </tr>
-                <tr>
-                  <th scope="row">Price</th>
-                  <td>Free</td>
-                </tr>
-              </tbody>
-            </table>
+            <div>
+              <h3>About the game</h3>
+              <p>PlusMath starts from the idea behind classic 24 Game puzzles, then opens up the keypad with exponents, roots, and factorials. A round takes under a minute, which makes it easy to play on a flight or a short commute.</p>
+              <table class="spec-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Developer</th>
+                    <td>R1laun Games</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Platform</th>
+                    <td>Android (Google Play)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Modes</th>
+                    <td>100 campaign levels, 100 math facts, Endless Solo (6 tiers)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Languages</th>
+                    <td>English, Russian, Spanish, Chinese, Arabic</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Operators</th>
+                    <td><span class="mono-code">+ − × ÷ ( ) ^ √ !</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Offline play</th>
+                    <td>Works in airplane mode with no internet</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Price</th>
+                    <td>Free</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
             <div class="spec-cta-row">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Download on Google Play</a>
-              <a class="btn btn-secondary" href="./games/plusmath/">More about PlusMath</a>
+              <a class="pill pill-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Download on Google Play</a>
+              <a class="pill pill-outline-dark" href="./games/plusmath/">More about PlusMath</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="roadmap" class="section section-white">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Games and what is next</h2>
+    <section id="roadmap" class="tile tile-parchment">
+      <div class="rail">
+        <div class="tile-head">
+          <h2>Games and what is next.</h2>
           <p>We keep our games lightweight and readable, and every title runs offline from day one.</p>
         </div>
 
@@ -279,7 +309,7 @@
               <p>100 offline math levels plus an Endless Solo mode. Use every digit once with powers, square roots, and factorials before losing three hearts.</p>
             </div>
             <div class="roadmap-action">
-              <a class="btn btn-secondary btn-sm" href="./games/plusmath/">Open game page</a>
+              <a href="./games/plusmath/">Open game page</a>
             </div>
           </article>
 
@@ -290,7 +320,7 @@
               <p>Harder 4-digit levels, player-suggested puzzles, and speedrun timers based on comments from our YouTube, Instagram, and TikTok channels.</p>
             </div>
             <div class="roadmap-action">
-              <a class="btn btn-secondary btn-sm" href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">Follow updates</a>
+              <a href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">Follow updates</a>
             </div>
           </article>
 
@@ -301,17 +331,17 @@
               <p>A second offline deduction puzzle game built in the same monochrome style. Early builds are in internal testing.</p>
             </div>
             <div class="roadmap-action">
-              <a class="btn btn-secondary btn-sm" href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Devlog on IG</a>
+              <a href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Devlog on IG</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="guides" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Guides and game comparisons</h2>
+    <section id="guides" class="tile tile-light">
+      <div class="rail">
+        <div class="tile-head">
+          <h2>Guides and game comparisons.</h2>
           <p>Notes on solving number-target puzzles and picking good offline math games on Android.</p>
         </div>
 
@@ -335,10 +365,10 @@
       </div>
     </section>
 
-    <section id="faq" class="section section-white">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Frequently asked questions</h2>
+    <section id="faq" class="tile tile-parchment">
+      <div class="rail">
+        <div class="tile-head">
+          <h2>Frequently asked questions.</h2>
           <p>Quick answers about R1laun Games, PlusMath rules, and offline play.</p>
         </div>
 
@@ -365,11 +395,11 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="rail">
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img src="./assets/avatar.png" alt="R1laun Games emblem" width="36" height="36">
+            <img src="./assets/avatar.png" alt="R1laun Games" width="28" height="28">
             <span>R1laun Games</span>
           </div>
           <p class="footer-note">Independent mobile game studio making offline math and logic puzzles.</p>
