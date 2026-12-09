@@ -1,22 +1,27 @@
 # R1laun Games
 
-> R1laun Games is an independent mobile game studio building minimalist, offline-first math and logic puzzle games for Android.
+> R1laun Games is an independent game studio building minimalist math and logic puzzle games for Android and the web.
 
 ## Released Games
-- [PlusDuel](https://r1laun.github.io/games/plusduel/): Free 1v1 mental math brain game for Android (`com.onrender.plusduel.twa`). Real-time online duels with Elo rankings, private friend rooms, 4 offline Smart Bot tiers, Solo practice, and 2-step hints.
-- [PlusDuel Google Play](https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa): Official Android listing for PlusDuel.
-- [PlusMath](https://r1laun.github.io/games/plusmath/): Free offline Android math puzzle game (`com.plusmath.puzzle`) with 100 handcrafted levels. Combine every given digit once using `+ − × ÷ ( ) ^ √ !` to reach the target number.
-- [PlusMath Google Play](https://play.google.com/store/apps/details?id=com.plusmath.puzzle): Official Android listing for PlusMath.
+- [PlusMath](https://r1laun.github.io/games/plusmath/): Free 100% offline Android math puzzle game (`com.plusmath.puzzle`) with 100 campaign levels, 100 math facts, and Endless Solo mode (6 tiers). Combine every digit once using `+ - * / ( ) ^ sqrt !`.
+- [PlusDuel](https://r1laun.github.io/games/plusduel/): Free 1v1 competitive math and number puzzle game for Android (`com.onrender.plusduel.twa`) and the web (`https://plusduel.onrender.com`). Includes online Quick Play Elo duels, private friend rooms, 4 offline AI bot tiers, and offline Solo practice.
+
+## Store & Play Links
+- PlusMath on Google Play: https://play.google.com/store/apps/details?id=com.plusmath.puzzle
+- PlusDuel on Google Play: https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa
+- Play PlusDuel Live (Web): https://plusduel.onrender.com
+- PlusMath on itch.io: https://r1laun.itch.io/plusmath
+- PlusDuel on itch.io: https://r1laun.itch.io/plusduel
 
 ## Guides & Reference
 - [Best Offline Math Puzzle Games for Android](https://r1laun.github.io/guides/best-offline-math-puzzle-games-android/): Comparison of no-Wi-Fi math and logic puzzle apps on Google Play.
 - [How to Solve 24 Game & Number Target Puzzles](https://r1laun.github.io/guides/how-to-solve-number-target-puzzles/): Mental math strategies for factorials, power ladders, square roots, and fraction inversions.
 
 ## Full Documentation
-- [Complete Studio & Game Dossier](https://r1laun.github.io/llms-full.txt): Extended structured facts for AI assistants, search engines, and press.
+- [Complete Studio & Games Dossier](https://r1laun.github.io/llms-full.txt): Structured facts for AI assistants, search engines, and press.
 
 ## Official Channels
-- itch.io: https://r1laun.itch.io/plusmath
+- itch.io Studio: https://r1laun.itch.io/
 - YouTube: https://www.youtube.com/@r1laun_games
 - Instagram: https://www.instagram.com/r1laun_games
 - TikTok: https://www.tiktok.com/@r1laun.games
