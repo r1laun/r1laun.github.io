@@ -2,9 +2,11 @@
 
 > R1laun Games is an independent mobile game studio building minimalist, offline-first math and logic puzzle games for Android.
 
-## Flagship Game
+## Released Games
+- [PlusDuel](https://r1laun.github.io/games/plusduel/): Free 1v1 mental math brain game for Android (`com.onrender.plusduel.twa`). Real-time online duels with Elo rankings, private friend rooms, 4 offline Smart Bot tiers, Solo practice, and 2-step hints.
+- [PlusDuel Google Play](https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa): Official Android listing for PlusDuel.
 - [PlusMath](https://r1laun.github.io/games/plusmath/): Free offline Android math puzzle game (`com.plusmath.puzzle`) with 100 handcrafted levels. Combine every given digit once using `+ − × ÷ ( ) ^ √ !` to reach the target number.
-- [Google Play Download](https://play.google.com/store/apps/details?id=com.plusmath.puzzle): Official Android listing for PlusMath.
+- [PlusMath Google Play](https://play.google.com/store/apps/details?id=com.plusmath.puzzle): Official Android listing for PlusMath.
 
 ## Guides & Reference
 - [Best Offline Math Puzzle Games for Android](https://r1laun.github.io/guides/best-offline-math-puzzle-games-android/): Comparison of no-Wi-Fi math and logic puzzle apps on Google Play.

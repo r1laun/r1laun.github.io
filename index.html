@@ -41,6 +41,7 @@
         "description": "Independent mobile game studio making offline math and logic puzzle games for Android.",
         "sameAs": [
           "https://play.google.com/store/apps/details?id=com.plusmath.puzzle",
+          "https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa",
           "https://r1laun.itch.io/",
           "https://www.youtube.com/@r1laun_games",
           "https://www.instagram.com/r1laun_games",
@@ -84,6 +85,35 @@
         ]
       },
       {
+        "@type": "VideoGame",
+        "@id": "https://r1laun.github.io/games/plusduel/#game",
+        "name": "PlusDuel",
+        "url": "https://r1laun.github.io/games/plusduel/",
+        "image": "https://r1laun.github.io/assets/og-image.png",
+        "description": "PlusDuel is a free 1v1 mental math and number puzzle game for Android by R1laun Games. Play real-time online duels, private friend rooms, 4 offline Smart Bot tiers, and Solo practice with 2-step hints.",
+        "genre": ["Puzzle", "Educational", "Math Puzzle", "Multiplayer"],
+        "playMode": ["MultiPlayer", "SinglePlayer"],
+        "gamePlatform": ["Android"],
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "author": { "@id": "https://r1laun.github.io/#organization" },
+        "publisher": { "@id": "https://r1laun.github.io/#organization" },
+        "installUrl": "https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "featureList": [
+          "Real-time 1v1 online duels with Elo rankings",
+          "Private rooms with short invite codes for friends",
+          "4 offline Smart Bot tiers and Solo practice modes",
+          "2-step smart hints and 5 languages (EN, RU, ES, ZH, AR)"
+        ]
+      },
+      {
         "@type": "FAQPage",
         "@id": "https://r1laun.github.io/#faq",
         "mainEntity": [
@@ -113,10 +143,10 @@
           },
           {
             "@type": "Question",
-            "name": "What other games is R1laun Games making?",
+            "name": "What other games has R1laun Games released?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "R1laun Games makes small, offline-first puzzle games for phones. Alongside updates to PlusMath, a second logic puzzle game is currently in early prototyping."
+              "text": "Alongside PlusMath, R1laun Games publishes PlusDuel, a free 1v1 mental math brain game for Android with online duels, private friend rooms, 4 offline Smart Bot tiers, Elo rankings, and Solo practice."
             }
           }
         ]
@@ -134,6 +164,7 @@
       </a>
       <nav aria-label="Global links">
         <ul class="global-links">
+          <li><a href="./games/plusduel/">PlusDuel</a></li>
           <li><a href="./games/plusmath/">PlusMath</a></li>
           <li><a href="./guides/best-offline-math-puzzle-games-android/">Offline games</a></li>
           <li><a href="./guides/how-to-solve-number-target-puzzles/">Strategy guide</a></li>
@@ -164,7 +195,7 @@
       <div class="rail hero-layout">
         <div class="hero-copy">
           <h1 data-enter>Offline math and logic puzzle games.</h1>
-          <p class="hero-lead" data-enter="2">R1laun Games is a small independent studio building mobile puzzles that work without Wi-Fi. Our first release, PlusMath, has 100 number levels for Android.</p>
+          <p class="hero-lead" data-enter="2">R1laun Games is a small independent studio building fast math and logic puzzles for Android, including PlusMath (100 offline levels) and PlusDuel (1v1 math duels online and offline).</p>
           <div class="hero-actions" data-enter="3">
             <a class="pill pill-primary" href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Play on Google Play</a>
             <a class="pill pill-outline" href="#plusmath">Try Level 19</a>
@@ -306,6 +337,17 @@
           <article class="roadmap-item">
             <div class="roadmap-status is-live">Released · Android</div>
             <div>
+              <h3>PlusDuel</h3>
+              <p>Fast 1v1 mental math duels and number puzzles. Play online ranked matches, duel friends in private rooms, or practice offline against 4 Smart Bot tiers and Solo modes.</p>
+            </div>
+            <div class="roadmap-action">
+              <a href="./games/plusduel/">Open game page</a>
+            </div>
+          </article>
+
+          <article class="roadmap-item">
+            <div class="roadmap-status is-live">Released · Android</div>
+            <div>
               <h3>PlusMath</h3>
               <p>100 offline math levels plus an Endless Solo mode. Use every digit once with powers, square roots, and factorials before losing three hearts.</p>
             </div>
@@ -387,6 +429,10 @@
             <p>Classic 24 Game puzzles always target 24 with four basic operations. PlusMath uses different targets on each board (like 64, 75, 120, 125, or 720) and adds exponents (<span class="mono-code">^</span>), square roots (<span class="mono-code">√</span>), and factorials (<span class="mono-code">!</span>).</p>
           </details>
           <details>
+            <summary>What is PlusDuel by R1laun Games?</summary>
+            <p>PlusDuel is our free 1v1 mental math game for Android. Both players get the same digits and target number and race to submit an exact expression first. You can play live online matches with Elo rankings, invite friends to private rooms, or train offline against 4 Smart Bot tiers and Solo modes. See the <a href="./games/plusduel/">PlusDuel page</a>.</p>
+          </details>
+          <details>
             <summary>Where can I follow R1laun Games and suggest puzzle ideas?</summary>
             <p>We post daily short math puzzles on <a href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Instagram</a>, and <a href="https://www.tiktok.com/@r1laun.games" target="_blank" rel="noopener">TikTok</a>. A plain-text studio summary for search tools and press is at <a href="./llms.txt">llms.txt</a>.</p>
           </details>
@@ -408,11 +454,13 @@
         <div class="footer-col">
           <h3>Games and guides</h3>
           <ul>
+            <li><a href="./games/plusduel/">PlusDuel (Android)</a></li>
             <li><a href="./games/plusmath/">PlusMath (Android)</a></li>
             <li><a href="./guides/best-offline-math-puzzle-games-android/">Best offline math games</a></li>
             <li><a href="./guides/how-to-solve-number-target-puzzles/">Number target strategy guide</a></li>
             <li><a href="./llms.txt">llms.txt</a></li>
-            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./privacy.html">Privacy Policy (PlusMath)</a></li>
+            <li><a href="./plusduel-privacy.html">Privacy Policy (PlusDuel)</a></li>
             <li><a href="./app-ads.txt">app-ads.txt</a></li>
             <li><a href="./sitemap.xml">XML Sitemap</a></li>
           </ul>
@@ -420,6 +468,7 @@
         <div class="footer-col">
           <h3>Official channels</h3>
           <ul>
+            <li><a href="https://play.google.com/store/apps/details?id=com.onrender.plusduel.twa" target="_blank" rel="noopener">Google Play (PlusDuel)</a></li>
             <li><a href="https://play.google.com/store/apps/details?id=com.plusmath.puzzle" target="_blank" rel="noopener">Google Play (PlusMath)</a></li>
             <li><a href="https://www.youtube.com/@r1laun_games" target="_blank" rel="noopener">YouTube (@r1laun_games)</a></li>
             <li><a href="https://www.instagram.com/r1laun_games" target="_blank" rel="noopener">Instagram (@r1laun_games)</a></li>
