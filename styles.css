@@ -1,10 +1,10 @@
 /* R1laun Games | Apple DESIGN.md + Anti-Slop Concentric Geometric Grid */
 :root {
-  /* Apple Surface & Ink Tokens */
-  --primary: #0066cc;
-  --primary-hover: #0055b3;
-  --primary-focus: #0071e3;
-  --primary-on-dark: #2997ff;
+  /* R1laun Brand Orange Accent (derived from #EB5E1A PlusMath/PlusDuel icons) */
+  --primary: #d94e0b;
+  --primary-hover: #be4207;
+  --primary-focus: #eb5e1a;
+  --primary-on-dark: #ff7a33;
 
   --canvas: #ffffff;
   --parchment: #f5f5f7;
