@@ -39,8 +39,7 @@
   /* Single Strict Rail Geometry (8px base unit) */
   --rail: 1080px;
   --gutter: 32px;
-  --nav-h: 44px;
-  --subnav-h: 52px;
+  --header-h: 60px;
 
   /* Apple Typography Stack */
   --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
@@ -125,43 +124,56 @@ img {
   padding-inline: var(--gutter);
 }
 
-/* 1. Apple Global Top Bar (44px, pure black) */
-.global-nav {
-  background: var(--black);
-  color: var(--on-dark);
-  height: var(--nav-h);
+/* 1. Single Precision Sticky Header (60px, strict 1fr auto 1fr alignment) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: var(--header-h);
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--hairline-soft);
 }
 
-.global-nav-inner {
+.header-inner {
   height: 100%;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 24px;
 }
 
-.global-brand {
+.header-brand {
+  justify-self: start;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: var(--on-dark);
-  font-size: 12px;
+  font-family: var(--font-display);
+  font-size: 16px;
   font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-.global-brand:hover {
+  letter-spacing: -0.015em;
+  color: var(--ink);
   text-decoration: none;
-  opacity: 0.85;
 }
 
-.global-brand img {
-  width: 20px;
-  height: 20px;
-  border-radius: 5px;
+.header-brand:hover {
+  text-decoration: none;
+  opacity: 0.82;
 }
 
-.global-links {
+.header-brand img {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  border: 1px solid var(--hairline-soft);
+}
+
+.header-nav {
+  justify-self: center;
+}
+
+.header-links {
   display: flex;
   align-items: center;
   gap: 28px;
@@ -170,76 +182,25 @@ img {
   padding: 0;
 }
 
-.global-links a {
-  color: #d2d2d7;
-  font-size: 12px;
+.header-links a {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  font-size: 14px;
   font-weight: 400;
-  letter-spacing: -0.01em;
+  color: var(--ink-secondary);
+  text-decoration: none;
   transition: color 140ms ease;
 }
 
-.global-links a:hover {
-  color: #ffffff;
-  text-decoration: none;
-}
-
-/* 2. Apple Frosted Sticky Sub-Nav (52px) */
-.sub-nav {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  height: var(--subnav-h);
-  background: rgba(245, 245, 247, 0.84);
-  backdrop-filter: saturate(180%) blur(20px);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid var(--hairline-soft);
-}
-
-.sub-nav-inner {
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.sub-nav-title {
-  font-family: var(--font-display);
-  font-size: 19px;
-  font-weight: 600;
-  letter-spacing: -0.015em;
+.header-links a:hover,
+.header-links a[aria-current="page"] {
   color: var(--ink);
   text-decoration: none;
 }
 
-.sub-nav-title:hover {
-  text-decoration: none;
-}
-
-.sub-nav-right {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.sub-nav-links {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.sub-nav-links a {
-  font-size: 12px;
-  font-weight: 400;
-  color: var(--ink-secondary);
-}
-
-.sub-nav-links a:hover {
-  color: var(--ink);
-  text-decoration: none;
+.header-cta {
+  justify-self: end;
 }
 
 /* Apple Pill Button Grammar (strictly one accent: #0066cc, active scale 0.95) */
@@ -302,9 +263,9 @@ img {
 }
 
 .pill-sm {
-  height: 30px;
-  padding: 0 14px;
-  font-size: 12px;
+  height: 34px;
+  padding: 0 16px;
+  font-size: 13px;
 }
 
 /* Single Entrance Animation */
@@ -328,7 +289,7 @@ img {
 /* Alternating Full-Bleed Apple Tiles (color change is the section divider) */
 .tile {
   padding-block: 88px;
-  scroll-margin-top: var(--subnav-h);
+  scroll-margin-top: var(--header-h);
 }
 
 .tile-light {
@@ -389,7 +350,7 @@ img {
 /* 3. Hero Tile: Strict 12-Column Alignment, Exact Above-the-Fold Geometry */
 .hero-tile {
   background: var(--canvas);
-  min-height: calc(100svh - var(--nav-h) - var(--subnav-h));
+  min-height: calc(100svh - var(--header-h));
   display: flex;
   align-items: center;
   padding-block: 64px;
@@ -1299,13 +1260,18 @@ img {
   }
 }
 
+@media (max-width: 760px) {
+  .header-inner {
+    grid-template-columns: 1fr auto;
+  }
+  .header-nav {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
   :root {
     --gutter: 20px;
-  }
-  .global-links,
-  .sub-nav-links {
-    display: none;
   }
   .tile {
     padding-block: 60px;
