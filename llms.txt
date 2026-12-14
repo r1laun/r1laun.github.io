@@ -3,7 +3,7 @@
 > R1laun Games is an independent game studio building minimalist math and logic puzzle games for Android and the web.
 
 ## Released Games
-- [PlusMath](https://r1laun.github.io/games/plusmath/): Free 100% offline Android math puzzle game (`com.plusmath.puzzle`) with 100 campaign levels, 100 math facts, and Endless Solo mode (6 tiers). Combine every digit once using `+ - * / ( ) ^ sqrt !`.
+- [PlusMath](https://r1laun.github.io/games/plusmath/): Free 100% offline Android math puzzle game (`com.plusmath.puzzle`, v1.2.1) with 100 campaign levels, Number Lab 1-20 (12 classic 4-digit boards like Four Fours, The Ladder, and Even Quartet), 100 math facts, and Endless Solo mode (6 tiers). Combine every digit once using `+ - * / ( ) ^ sqrt !`.
 - [PlusDuel](https://r1laun.github.io/games/plusduel/): Free 1v1 competitive math and number puzzle game for Android (`com.onrender.plusduel.twa`) and the web (`https://plusduel.onrender.com`). Includes online Quick Play Elo duels, private friend rooms, 4 offline AI bot tiers, and offline Solo practice.
 
 ## Store & Play Links
